@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🇩🇪 Урок 1 A0 — Алфавіт · Читання · Знайомство</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Nunito:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f3ec;
+  --surface:#ffffff;
+  --ink:#1a1a2e;
+  --ink2:#4a4a6a;
+  --gold:#e8a020;
+  --gold-bg:#fff8e8;
+  --gold-border:#f0c060;
+  --red:#d63031;
+  --red-bg:#fff0ef;
+  --blue:#2d5be3;
+  --blue-bg:#eef3ff;
+  --green:#00896a;
+  --green-bg:#edfaf5;
+  --purple:#7c3aed;
+  --purple-bg:#f4f0ff;
+  --teal:#0891b2;
+  --teal-bg:#ecfeff;
+  --border:#e2ddd5;
+  --radius:14px;
+  --shadow:0 2px 16px rgba(0,0,0,.07);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Nunito',sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  font-size:14px;
+  line-height:1.6;
+}
+
+/* ─── HEADER ─── */
+.hero{
+  background:linear-gradient(135deg,#1a1a2e 0%,#2d1b69 50%,#1e3a5f 100%);
+  color:#fff;
+  padding:32px 28px 28px;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+.hero::after{
+  content:'';position:absolute;inset:0;
+  background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+.hero>*{position:relative;}
+.flag{font-size:40px;margin-bottom:8px;display:block;}
+.hero h1{
+  font-family:'Unbounded',sans-serif;
+  font-size:22px;font-weight:900;
+  line-height:1.2;margin-bottom:10px;
+  color:#fff;
+}
+.hero h1 span{color:var(--gold);}
+.hero-chips{
+  display:flex;gap:8px;justify-content:center;
+  flex-wrap:wrap;margin-top:14px;
+}
+.chip{
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.2);
+  color:#fff;font-size:11px;font-weight:600;
+  padding:4px 12px;border-radius:20px;
+}
+
+/* ─── NAV TABS ─── */
+.nav{
+  display:flex;overflow-x:auto;
+  background:#fff;
+  border-bottom:2px solid var(--border);
+  position:sticky;top:0;z-index:50;
+  scrollbar-width:none;
+  box-shadow:var(--shadow);
+}
+.nav::-webkit-scrollbar{display:none;}
+.nav-tab{
+  padding:10px 14px;
+  background:none;border:none;
+  font-family:'Nunito',sans-serif;
+  font-size:11px;font-weight:700;
+  color:var(--ink2);
+  cursor:pointer;white-space:nowrap;
+  border-bottom:2px solid transparent;
+  transition:all .2s;
+  letter-spacing:.3px;
+}
+.nav-tab:hover,.nav-tab.on{
+  color:var(--gold);
+  border-bottom-color:var(--gold);
+}
+
+/* ─── CONTENT ─── */
+.content{max-width:860px;margin:0 auto;padding:0 18px 60px;}
+
+/* ─── BLOCKS ─── */
+.block{
+  margin:20px 0;
+  background:var(--surface);
+  border-radius:var(--radius);
+  border:1.5px solid var(--border);
+  overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.block-head{
+  padding:14px 20px;
+  display:flex;align-items:center;gap:12px;
+  border-bottom:1.5px solid var(--border);
+}
+.bh-icon{
+  width:42px;height:42px;
+  border-radius:10px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:20px;flex-shrink:0;
+}
+.bh-text h2{font-size:15px;font-weight:800;margin-bottom:1px;}
+.bh-text p{font-size:11px;color:var(--ink2);}
+.bh-time{
+  margin-left:auto;
+  font-size:10px;font-weight:700;
+  padding:3px 10px;border-radius:12px;
+  white-space:nowrap;
+}
+.block-body{padding:20px;}
+
+/* color themes */
+.t-gold .bh-icon{background:var(--gold-bg);}
+.t-gold .bh-time{background:var(--gold-bg);color:var(--gold);border:1px solid var(--gold-border);}
+.t-red .bh-icon{background:var(--red-bg);}
+.t-red .bh-time{background:var(--red-bg);color:var(--red);border:1px solid #fca5a5;}
+.t-blue .bh-icon{background:var(--blue-bg);}
+.t-blue .bh-time{background:var(--blue-bg);color:var(--blue);border:1px solid #bfdbfe;}
+.t-green .bh-icon{background:var(--green-bg);}
+.t-green .bh-time{background:var(--green-bg);color:var(--green);border:1px solid #6ee7b7;}
+.t-purple .bh-icon{background:var(--purple-bg);}
+.t-purple .bh-time{background:var(--purple-bg);color:var(--purple);border:1px solid #c4b5fd;}
+.t-teal .bh-icon{background:var(--teal-bg);}
+.t-teal .bh-time{background:var(--teal-bg);color:var(--teal);border:1px solid #a5f3fc;}
+
+/* ─── CALLOUT ─── */
+.note{
+  display:flex;gap:10px;
+  border-radius:10px;padding:12px 14px;
+  margin:12px 0;font-size:13px;line-height:1.65;
+}
+.note-ico{font-size:18px;flex-shrink:0;margin-top:1px;}
+.note b{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:1px;margin-bottom:3px;}
+.n-gold{background:var(--gold-bg);border:1px solid var(--gold-border);}
+.n-gold b{color:var(--gold);}
+.n-red{background:var(--red-bg);border:1px solid #fca5a5;}
+.n-red b{color:var(--red);}
+.n-blue{background:var(--blue-bg);border:1px solid #bfdbfe;}
+.n-blue b{color:var(--blue);}
+.n-green{background:var(--green-bg);border:1px solid #6ee7b7;}
+.n-green b{color:var(--green);}
+
+/* ─── SECTION TITLE ─── */
+.st{font-size:13.5px;font-weight:800;margin:18px 0 10px;display:flex;align-items:center;gap:7px;}
+
+/* ─── ALPHABET GRID ─── */
+.abc-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(68px,1fr));
+  gap:6px;margin:10px 0;
+}
+.abc-card{
+  background:var(--bg);
+  border:1.5px solid var(--border);
+  border-radius:10px;
+  padding:8px 4px;
+  text-align:center;
+  cursor:pointer;
+  transition:all .18s;
+  user-select:none;
+}
+.abc-card:hover,.abc-card:active{
+  background:var(--gold-bg);
+  border-color:var(--gold-border);
+  transform:translateY(-2px);
+  box-shadow:0 4px 12px rgba(232,160,32,.2);
+}
+.abc-card.special{
+  background:var(--gold-bg);
+  border-color:var(--gold-border);
+}
+.ac-l{font-family:'Unbounded',sans-serif;font-size:17px;line-height:1.1;margin-bottom:3px;}
+.ac-s{font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--gold);font-weight:500;margin-bottom:2px;}
+.ac-e{font-size:9px;color:var(--ink2);}
+
+/* ─── TABLE ─── */
+.tw{overflow-x:auto;margin:10px 0;border-radius:10px;border:1.5px solid var(--border);}
+table{width:100%;border-collapse:collapse;font-size:12.5px;}
+th{
+  background:var(--gold-bg);
+  font-size:9.5px;text-transform:uppercase;letter-spacing:1.2px;
+  font-weight:800;color:var(--gold);
+  padding:8px 12px;text-align:left;
+  border-bottom:1.5px solid var(--gold-border);
+}
+td{padding:8px 12px;border-bottom:1px solid var(--border);vertical-align:top;}
+tr:last-child td{border-bottom:none;}
+tr:nth-child(even) td{background:#fafaf8;}
+.de{font-family:'Unbounded',sans-serif;font-size:12px;font-weight:700;}
+.ph{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--gold);}
+.uk{font-size:11.5px;color:var(--ink2);}
+.ex{font-size:11px;color:var(--blue);font-style:italic;}
+
+/* ─── PH CHIPS ─── */
+.ph-row{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;}
+.ph-chip{
+  display:flex;flex-direction:column;align-items:center;
+  background:var(--bg);border:1.5px solid var(--border);
+  border-radius:8px;padding:8px 11px;
+  min-width:68px;cursor:pointer;transition:all .18s;
+}
+.ph-chip:hover{background:var(--gold-bg);border-color:var(--gold-border);}
+.ph-l{font-family:'Unbounded',sans-serif;font-size:17px;line-height:1.1;}
+.ph-s{font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--gold);margin-top:3px;}
+.ph-e{font-size:9px;color:var(--ink2);margin-top:2px;}
+
+/* ─── RULE BOX ─── */
+.rule{
+  background:var(--red-bg);border:1.5px solid #fca5a5;
+  border-radius:10px;padding:12px 16px;margin:10px 0;
+}
+.rule h4{font-size:10px;font-weight:800;color:var(--red);text-transform:uppercase;letter-spacing:1.2px;margin-bottom:7px;}
+
+/* ─── VOCAB CARDS ─── */
+.vc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:10px 0;}
+.vc{
+  background:var(--bg);border:1.5px solid var(--border);
+  border-radius:10px;padding:12px;
+  text-align:center;cursor:pointer;transition:all .18s;
+}
+.vc:hover{background:var(--gold-bg);border-color:var(--gold-border);transform:translateY(-2px);}
+.vc-de{font-family:'Unbounded',sans-serif;font-size:12px;font-weight:700;margin-bottom:4px;}
+.vc-ph{font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--gold);margin-bottom:4px;}
+.vc-uk{font-size:11px;color:var(--ink2);font-style:italic;}
+.vc-use{font-size:10px;color:var(--blue);margin-top:3px;}
+
+/* ─── DIALOGUE ─── */
+.dlg{background:var(--bg);border-radius:10px;overflow:hidden;margin:10px 0;border:1.5px solid var(--border);}
+.dl{display:flex;gap:9px;padding:9px 13px;border-bottom:1px solid var(--border);align-items:flex-start;}
+.dl:last-child{border-bottom:none;}
+.sp{font-size:9px;font-weight:800;letter-spacing:.7px;padding:2px 8px;border-radius:3px;flex-shrink:0;margin-top:3px;}
+.sp-a{background:var(--blue-bg);color:var(--blue);}
+.sp-b{background:var(--red-bg);color:var(--red);}
+.dl-t{font-size:13px;line-height:1.6;}
+.dl-t small{display:block;font-size:11px;color:var(--ink2);font-style:italic;margin-top:2px;}
+
+/* ─── EXERCISES ─── */
+.ex-block{
+  background:var(--bg);border:1.5px solid var(--border);
+  border-radius:10px;padding:16px;margin:10px 0;
+}
+.ex-label{
+  font-size:10.5px;font-weight:800;color:var(--gold);
+  text-transform:uppercase;letter-spacing:1px;
+  margin-bottom:12px;display:flex;align-items:center;gap:7px;
+}
+.ex-n{
+  width:19px;height:19px;border-radius:50%;
+  background:var(--gold);color:#fff;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:9.5px;font-weight:800;flex-shrink:0;
+}
+
+/* MC */
+.mc-q{font-size:13px;margin-bottom:8px;font-weight:600;}
+.mc-opts{display:flex;flex-direction:column;gap:5px;margin-bottom:12px;}
+.mc-o{
+  display:flex;align-items:center;gap:8px;
+  padding:8px 12px;border-radius:8px;
+  background:#fff;border:1.5px solid var(--border);
+  cursor:pointer;font-size:12.5px;transition:all .18s;
+}
+.mc-o:hover{background:var(--blue-bg);border-color:#bfdbfe;}
+.mc-o.ok{background:var(--green-bg)!important;border-color:#6ee7b7!important;color:var(--green);pointer-events:none;}
+.mc-o.bad{background:var(--red-bg)!important;border-color:#fca5a5!important;color:var(--red);pointer-events:none;}
+.mc-dot{width:7px;height:7px;border-radius:50%;background:var(--border);flex-shrink:0;}
+
+/* GAP */
+.gap-s{font-size:13.5px;line-height:2.4;margin-bottom:7px;}
+.gap-i{
+  display:inline-block;min-width:80px;
+  border:none;border-bottom:2px solid var(--gold);
+  background:transparent;color:var(--ink);
+  font-family:'Unbounded',sans-serif;font-size:12px;
+  padding:0 4px;text-align:center;outline:none;
+}
+.gap-i:focus{border-color:var(--blue);}
+.gap-i.ok{border-color:var(--green);color:var(--green);}
+.gap-i.bad{border-color:var(--red);color:var(--red);}
+
+/* BUTTONS */
+.btn{
+  padding:8px 18px;
+  border:none;border-radius:7px;
+  font-family:'Nunito',sans-serif;
+  font-size:11.5px;font-weight:800;
+  cursor:pointer;transition:all .18s;
+  letter-spacing:.3px;
+}
+.btn-ok{background:var(--gold);color:#fff;}
+.btn-ok:hover{background:#d4900a;transform:translateY(-1px);}
+.btn-show{background:var(--bg);color:var(--ink2);border:1.5px solid var(--border);margin-left:6px;}
+.btn-show:hover{border-color:var(--ink2);color:var(--ink);}
+.ans-box{
+  display:none;margin-top:8px;
+  font-size:12px;color:var(--green);
+  background:var(--green-bg);border-radius:7px;
+  padding:7px 11px;border:1px solid #6ee7b7;line-height:1.7;
+}
+
+/* FLIP CARDS */
+.flip-wrap{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0;}
+.flip-c{width:120px;height:70px;perspective:600px;cursor:pointer;}
+.flip-i{width:100%;height:100%;transition:transform .4s;transform-style:preserve-3d;position:relative;}
+.flip-c.flipped .flip-i{transform:rotateY(180deg);}
+.card-f{
+  position:absolute;width:100%;height:100%;backface-visibility:hidden;
+  border-radius:8px;display:flex;align-items:center;justify-content:center;
+  font-size:11px;font-weight:700;text-align:center;padding:6px;
+}
+.cf{background:var(--blue-bg);border:1.5px solid #bfdbfe;color:var(--blue);font-size:9.5px;text-transform:uppercase;letter-spacing:.7px;}
+.cb{background:var(--gold-bg);border:1.5px solid var(--gold-border);color:var(--ink);transform:rotateY(180deg);font-family:'Unbounded',sans-serif;font-size:11px;}
+.cb small{display:block;font-family:'Nunito',sans-serif;font-size:9px;color:var(--ink2);margin-top:2px;font-weight:600;}
+
+/* GAME */
+.game-card{
+  background:var(--blue-bg);border:1.5px solid #bfdbfe;
+  border-radius:12px;padding:18px;margin:10px 0;
+}
+.game-title{font-family:'Unbounded',sans-serif;font-size:15px;font-weight:700;color:var(--blue);margin-bottom:9px;}
+.grl{list-style:none;counter-reset:rc;}
+.grl li{
+  counter-increment:rc;
+  display:flex;gap:9px;align-items:flex-start;
+  padding:6px 0;border-bottom:1px solid rgba(0,0,0,.05);
+  font-size:12.5px;line-height:1.55;
+}
+.grl li:last-child{border-bottom:none;}
+.grl li::before{
+  content:counter(rc);
+  width:20px;height:20px;
+  background:var(--blue);color:#fff;
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:9.5px;font-weight:800;flex-shrink:0;margin-top:1px;
+}
+.sit{
+  display:flex;gap:8px;align-items:flex-start;
+  font-size:12px;padding:6px 10px;
+  background:#fff;border-radius:7px;margin-bottom:5px;
+  border:1px solid #bfdbfe;
+}
+.sit-n{color:var(--blue);font-weight:800;flex-shrink:0;}
+
+/* SPEAKING */
+.spq{display:flex;align-items:flex-start;gap:9px;padding:10px 0;border-bottom:1px solid var(--border);}
+.spq:last-child{border-bottom:none;}
+.qn{
+  width:26px;height:26px;
+  background:var(--red-bg);border:1.5px solid #fca5a5;
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:10.5px;font-weight:800;color:var(--red);flex-shrink:0;
+}
+.qb{font-size:13px;line-height:1.6;}
+.qh{font-size:11.5px;color:var(--ink2);font-style:italic;margin-top:2px;}
+
+/* ROLEPLAY */
+.rp{
+  background:var(--red-bg);border:1.5px solid #fca5a5;
+  border-radius:10px;padding:16px;margin-top:16px;
+}
+.rp-title{font-size:10px;font-weight:800;color:var(--red);text-transform:uppercase;letter-spacing:1px;margin-bottom:9px;}
+
+/* TEST */
+.tq{background:var(--bg);border-radius:9px;padding:13px;margin:8px 0;border:1.5px solid var(--border);}
+.tq-l{font-size:9.5px;font-weight:800;color:var(--gold);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px;}
+.tq-t{font-size:13px;line-height:1.55;margin-bottom:8px;font-weight:600;}
+.tq-opts{display:flex;flex-wrap:wrap;gap:6px;}
+.tq-o{
+  padding:5px 13px;
+  background:#fff;border:1.5px solid var(--border);
+  border-radius:18px;font-size:12px;font-weight:600;
+  cursor:pointer;transition:all .18s;
+}
+.tq-o:hover{background:var(--gold-bg);border-color:var(--gold-border);color:var(--gold);}
+.tq-o.ok{background:var(--green-bg);border-color:#6ee7b7;color:var(--green);pointer-events:none;}
+.tq-o.bad{background:var(--red-bg);border-color:#fca5a5;color:var(--red);pointer-events:none;}
+
+/* SUMMARY */
+.sum-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;margin-top:12px;}
+.sum-c{
+  background:var(--gold-bg);border:1.5px solid var(--gold-border);
+  border-radius:10px;padding:13px;text-align:center;
+}
+.sc-em{font-size:24px;margin-bottom:6px;}
+.sc-t{font-size:9.5px;font-weight:800;color:var(--gold);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;}
+.sc-b{font-size:11.5px;color:var(--ink2);line-height:1.5;}
+
+/* HW */
+.hw-item{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid var(--border);align-items:flex-start;}
+.hw-item:last-child{border-bottom:none;}
+.hw-ico{width:38px;height:38px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
+.hw-i-w{background:var(--blue-bg);}
+.hw-i-s{background:var(--red-bg);}
+.hw-i-c{background:var(--green-bg);}
+.hw-body h4{font-size:13px;font-weight:800;margin-bottom:4px;}
+.hw-body p{font-size:12px;color:var(--ink2);line-height:1.6;}
+.hw-eg{margin-top:7px;padding:7px 11px;background:var(--bg);border-left:3px solid var(--gold);border-radius:0 7px 7px 0;font-size:12px;font-style:italic;color:var(--ink);}
+
+/* DIVIDER */
+.sdiv{height:1px;background:var(--border);margin:16px 0;}
+
+/* QUOTE */
+.quote{
+  margin-top:16px;padding:18px;
+  background:var(--gold-bg);border-radius:12px;border:1.5px solid var(--gold-border);
+  text-align:center;
+}
+.quote p:first-child{font-family:'Unbounded',sans-serif;font-size:14px;color:var(--gold);margin-bottom:5px;}
+.quote p:last-child{font-size:11px;color:var(--ink2);}
+
+/* PROGRESS DOTS */
+.pdots{display:flex;gap:5px;justify-content:center;padding:14px 0 4px;}
+.pd{
+  height:5px;border-radius:3px;cursor:pointer;transition:all .2s;background:var(--border);
+}
+.pd.on{background:var(--gold);}
+
+/* SCROLL FADE */
+.block{opacity:0;transform:translateY(16px);transition:opacity .4s,transform .4s;}
+.block.vis{opacity:1;transform:none;}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="flag">🇩🇪</span>
+  <h1>Das Alphabet<br><span>&amp; erste Worte</span></h1>
+  <div class="hero-chips">
+    <div class="chip">⏱ 50 хвилин</div>
+    <div class="chip">🎯 Рівень A0</div>
+    <div class="chip">👤 Індивідуальний</div>
+    <div class="chip">📚 11 блоків</div>
+  </div>
+</header>
+
+<nav class="nav">
+  <button class="nav-tab on" onclick="go('b1')">🔥 Розминка</button>
+  <button class="nav-tab" onclick="go('b2')">🗺️ Тема</button>
+  <button class="nav-tab" onclick="go('b3')">🔤 Алфавіт</button>
+  <button class="nav-tab" onclick="go('b4')">📖 Читання</button>
+  <button class="nav-tab" onclick="go('b5')">👋 Привітання</button>
+  <button class="nav-tab" onclick="go('b6')">✏️ Вправи</button>
+  <button class="nav-tab" onclick="go('b7')">🎮 Гра</button>
+  <button class="nav-tab" onclick="go('b8')">🗣️ Говоріння</button>
+  <button class="nav-tab" onclick="go('b9')">🧪 Тест</button>
+  <button class="nav-tab" onclick="go('b10')">✅ Підсумок</button>
+  <button class="nav-tab" onclick="go('b11')">📝 ДЗ</button>
+</nav>
+
+<div class="content">
+
+<!-- ══ 1 WARM-UP ══ -->
+<div class="block t-gold" id="b1">
+  <div class="block-head">
+    <div class="bh-icon">🔥</div>
+    <div class="bh-text"><h2>Warm-up — Розминка</h2><p>Вмикаємо мовний двигун</p></div>
+    <div class="bh-time">⏱ 5 хв</div>
+  </div>
+  <div class="block-body">
+    <div class="note n-gold"><div class="note-ico">👋</div><div><b>Для викладача</b>Легкий старт — зніми стрес, налаштуй учня. Вплітай перші слова по-німецьки вже зараз.</div></div>
+
+    <div class="st">🌍 Запитання-розігрів</div>
+    <div class="ex-block" style="background:var(--gold-bg);border-color:var(--gold-border);">
+      <p style="font-size:14px;font-weight:700;">«Які асоціації викликає слово DEUTSCH?»</p>
+      <p style="font-size:12px;color:var(--ink2);margin-top:5px;">BMW? Берлін? Пиво? Футбол? — Все підходить! Мозок уже активований 😄</p>
+    </div>
+
+    <div class="st">💬 Міні-діалог — послухай та здогадайся</div>
+    <p style="font-size:12px;color:var(--ink2);margin-bottom:8px;">Викладач читає вголос — учень слухає і шукає знайомі слова:</p>
+    <div class="dlg">
+      <div class="dl"><span class="sp sp-a">A</span><div class="dl-t">Hallo! Guten Morgen!<small>Привіт! Добрий ранок!</small></div></div>
+      <div class="dl"><span class="sp sp-b">B</span><div class="dl-t">Hallo! Wie heißen Sie?<small>Привіт! Як вас звати?</small></div></div>
+      <div class="dl"><span class="sp sp-a">A</span><div class="dl-t">Ich heiße Anna. Und Sie?<small>Мене звати Анна. А вас?</small></div></div>
+      <div class="dl"><span class="sp sp-b">B</span><div class="dl-t">Ich heiße Thomas. Freut mich!<small>Мене звати Томас. Приємно!</small></div></div>
+    </div>
+    <div class="note n-blue"><div class="note-ico">🎯</div><div><b>Завдання учню</b>Скільки слів впізнав? Які звуки незвичні? Що нагадує знайому мову?</div></div>
+  </div>
+</div>
+
+<!-- ══ 2 INTRO ══ -->
+<div class="block t-blue" id="b2">
+  <div class="block-head">
+    <div class="bh-icon">🗺️</div>
+    <div class="bh-text"><h2>Введення теми</h2><p>Що і навіщо вивчаємо сьогодні</p></div>
+    <div class="bh-time">⏱ 5 хв</div>
+  </div>
+  <div class="block-body">
+    <div class="note n-blue"><div class="note-ico">✈️</div><div><b>Мотиваційна ситуація</b>Ти вперше прилетів до Берліна. Скрізь написи по-німецьки. На стійці готелю тебе вітають. Щоб не стояти розгублено — потрібен алфавіт, вимова і кілька фраз. Саме це ми й вивчимо!</div></div>
+    <div class="st">📋 План уроку</div>
+    <div style="display:flex;flex-direction:column;gap:7px;">
+      <div style="display:flex;gap:10px;align-items:center;font-size:13px;"><span style="color:var(--gold);font-weight:800;min-width:20px;">①</span><span><b>Das Alphabet</b> — 26 + 4 літери, назви, звуки</span></div>
+      <div style="display:flex;gap:10px;align-items:center;font-size:13px;"><span style="color:var(--gold);font-weight:800;min-width:20px;">②</span><span><b>Правила читання</b> — дифтонги, приголосні комбінації, наголос</span></div>
+      <div style="display:flex;gap:10px;align-items:center;font-size:13px;"><span style="color:var(--gold);font-weight:800;min-width:20px;">③</span><span><b>Привітання і прощання</b> — фрази на всі ситуації</span></div>
+      <div style="display:flex;gap:10px;align-items:center;font-size:13px;"><span style="color:var(--gold);font-weight:800;min-width:20px;">④</span><span><b>Знайомство</b> — розповісти про себе, запитати про іншого</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 3 ALPHABET ══ -->
+<div class="block t-gold" id="b3">
+  <div class="block-head">
+    <div class="bh-icon">🔤</div>
+    <div class="bh-text"><h2>Das Alphabet — Алфавіт</h2><p>26 + 4 спеціальні літери</p></div>
+    <div class="bh-time">⏱ 7 хв</div>
+  </div>
+  <div class="block-body">
+    <div class="note n-gold"><div class="note-ico">💡</div><div><b>Головна перевага</b>У німецькій кожна буква читається однаково! Вивчив алфавіт — вже можеш читати будь-яке слово вголос.</div></div>
+
+    <div class="st">📋 Усі 30 літер — клікай для фокусу!</div>
+    <div class="abc-grid">
+      <div class="abc-card"><div class="ac-l">A a</div><div class="ac-s">[а]</div><div class="ac-e">Alt, Auto</div></div>
+      <div class="abc-card"><div class="ac-l">B b</div><div class="ac-s">[бе]</div><div class="ac-e">Buch, Bus</div></div>
+      <div class="abc-card"><div class="ac-l">C c</div><div class="ac-s">[це/ка]</div><div class="ac-e">Café</div></div>
+      <div class="abc-card"><div class="ac-l">D d</div><div class="ac-s">[де]</div><div class="ac-e">Danke</div></div>
+      <div class="abc-card"><div class="ac-l">E e</div><div class="ac-s">[е]</div><div class="ac-e">Ende</div></div>
+      <div class="abc-card"><div class="ac-l">F f</div><div class="ac-s">[еф]</div><div class="ac-e">Frau</div></div>
+      <div class="abc-card"><div class="ac-l">G g</div><div class="ac-s">[ге]</div><div class="ac-e">gut</div></div>
+      <div class="abc-card"><div class="ac-l">H h</div><div class="ac-s">[ха]</div><div class="ac-e">Hallo</div></div>
+      <div class="abc-card"><div class="ac-l">I i</div><div class="ac-s">[і]</div><div class="ac-e">ich</div></div>
+      <div class="abc-card"><div class="ac-l">J j</div><div class="ac-s">[йот]</div><div class="ac-e">ja, Jahr</div></div>
+      <div class="abc-card"><div class="ac-l">K k</div><div class="ac-s">[ка]</div><div class="ac-e">Kind</div></div>
+      <div class="abc-card"><div class="ac-l">L l</div><div class="ac-s">[ел]</div><div class="ac-e">Lehrer</div></div>
+      <div class="abc-card"><div class="ac-l">M m</div><div class="ac-s">[ем]</div><div class="ac-e">Mann</div></div>
+      <div class="abc-card"><div class="ac-l">N n</div><div class="ac-s">[ен]</div><div class="ac-e">Name</div></div>
+      <div class="abc-card"><div class="ac-l">O o</div><div class="ac-s">[о]</div><div class="ac-e">Oma</div></div>
+      <div class="abc-card"><div class="ac-l">P p</div><div class="ac-s">[пе]</div><div class="ac-e">Papa</div></div>
+      <div class="abc-card"><div class="ac-l">Q q</div><div class="ac-s">[ку]</div><div class="ac-e">Quelle</div></div>
+      <div class="abc-card"><div class="ac-l">R r</div><div class="ac-s">[ер]</div><div class="ac-e">Rot</div></div>
+      <div class="abc-card"><div class="ac-l">S s</div><div class="ac-s">[ес]</div><div class="ac-e">Sonne</div></div>
+      <div class="abc-card"><div class="ac-l">T t</div><div class="ac-s">[те]</div><div class="ac-e">Tag</div></div>
+      <div class="abc-card"><div class="ac-l">U u</div><div class="ac-s">[у]</div><div class="ac-e">und</div></div>
+      <div class="abc-card"><div class="ac-l">V v</div><div class="ac-s">[фау]</div><div class="ac-e">Vater</div></div>
+      <div class="abc-card"><div class="ac-l">W w</div><div class="ac-s">[ве]</div><div class="ac-e">Wie</div></div>
+      <div class="abc-card"><div class="ac-l">X x</div><div class="ac-s">[ікс]</div><div class="ac-e">extra</div></div>
+      <div class="abc-card"><div class="ac-l">Y y</div><div class="ac-s">[іпс.]</div><div class="ac-e">System</div></div>
+      <div class="abc-card"><div class="ac-l">Z z</div><div class="ac-s">[цет]</div><div class="ac-e">Zeit</div></div>
+      <div class="abc-card special"><div class="ac-l">Ä ä</div><div class="ac-s">[е]</div><div class="ac-e">spät</div></div>
+      <div class="abc-card special"><div class="ac-l">Ö ö</div><div class="ac-s">[öö]</div><div class="ac-e">schön</div></div>
+      <div class="abc-card special"><div class="ac-l">Ü ü</div><div class="ac-s">[üü]</div><div class="ac-e">über</div></div>
+      <div class="abc-card special"><div class="ac-l">ß</div><div class="ac-s">[ес-цет]</div><div class="ac-e">heiße</div></div>
+    </div>
+
+    <div class="note n-red" style="margin-top:12px;"><div class="note-ico">🔑</div><div><b>Умлаути — 3 особливі літери</b><b style="font-weight:400;">Ä</b> = як «е» · <b style="font-weight:400;">Ö</b> = скажи «е» і округли губи · <b style="font-weight:400;">Ü</b> = скажи «і» і округли губи · <b style="font-weight:400;">ß</b> = подвійне «с» після довгого голосного</div></div>
+
+    <div class="sdiv"></div>
+    <div class="st">🎵 Важливі назви букв</div>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Група</th><th>Букви</th><th>Назва</th><th>⚠️ Зверни увагу</th></tr></thead>
+        <tbody>
+          <tr><td class="uk">Пастки!</td><td class="de">V</td><td class="ph">[фау]</td><td class="uk">V = [ф], а не [в]!</td></tr>
+          <tr><td class="uk">Пастки!</td><td class="de">W</td><td class="ph">[ве]</td><td class="uk">W = [в], а не [w]!</td></tr>
+          <tr><td class="uk">Пастки!</td><td class="de">J</td><td class="ph">[йот]</td><td class="uk">J = [й], а не [дж]!</td></tr>
+          <tr><td class="uk">Пастки!</td><td class="de">Z</td><td class="ph">[цет]</td><td class="uk">Z = [ц], а не [з]!</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note n-green"><div class="note-ico">🏋️</div><div><b>Міні-вправа прямо зараз</b>Вимов алфавіт разом від A до Z. Зупиняйся на: V, W, Z, J, Ä, Ö, Ü, ß</div></div>
+  </div>
+</div>
+
+<!-- ══ 4 READING RULES ══ -->
+<div class="block t-red" id="b4">
+  <div class="block-head">
+    <div class="bh-icon">📖</div>
+    <div class="bh-text"><h2>Правила читання</h2><p>Дифтонги · Приголосні · Наголос</p></div>
+    <div class="bh-time">⏱ 8 хв</div>
+  </div>
+  <div class="block-body">
+    <div class="note n-gold"><div class="note-ico">⭐</div><div><b>Золоте правило</b>Пишемо — читаємо! Майже кожна буква вимовляється чітко і завжди однаково. Це набагато легше, ніж англійська!</div></div>
+
+    <div class="st" style="color:var(--red);">🔵 Голосні — Vokale</div>
+    <div class="ph-row">
+      <div class="ph-chip"><span class="ph-l">A</span><span class="ph-s">[а/аа]</span><span class="ph-e">Mann/Staat</span></div>
+      <div class="ph-chip"><span class="ph-l">E</span><span class="ph-s">[е/ее]</span><span class="ph-e">Ende/See</span></div>
+      <div class="ph-chip"><span class="ph-l">I</span><span class="ph-s">[і]</span><span class="ph-e">ich, mit</span></div>
+      <div class="ph-chip"><span class="ph-l">O</span><span class="ph-s">[о/оо]</span><span class="ph-e">oft/Boot</span></div>
+      <div class="ph-chip"><span class="ph-l">U</span><span class="ph-s">[у/уу]</span><span class="ph-e">und/Buch</span></div>
+      <div class="ph-chip"><span class="ph-l">Ä</span><span class="ph-s">[е/ее]</span><span class="ph-e">spät/Käse</span></div>
+      <div class="ph-chip"><span class="ph-l">Ö</span><span class="ph-s">[öö]</span><span class="ph-e">schön</span></div>
+      <div class="ph-chip"><span class="ph-l">Ü</span><span class="ph-s">[üü]</span><span class="ph-e">über</span></div>
+    </div>
+
+    <div class="sdiv"></div>
+    <div class="st" style="color:var(--red);">🟡 Дифтонги — двобуквені голосні</div>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Комбо</th><th>Вимова</th><th>Приклад</th><th>Транскрипція</th><th>Переклад</th></tr></thead>
+        <tbody>
+          <tr><td class="de">ie</td><td class="ph">довге [ії]</td><td class="de">wie, Sie</td><td class="ph">[ві], [зі]</td><td class="uk">як, Ви</td></tr>
+          <tr><td class="de">ei / ai</td><td class="ph">[ай]</td><td class="de">heiße, nein</td><td class="ph">[хайсе], [найн]</td><td class="uk">звати, ні</td></tr>
+          <tr><td class="de">eu / äu</td><td class="ph">[ой]</td><td class="de">Deutsch, neu</td><td class="ph">[дойч], [ной]</td><td class="uk">нім., новий</td></tr>
+          <tr><td class="de">au</td><td class="ph">[ау]</td><td class="de">auch, Haus</td><td class="ph">[аух], [хаус]</td><td class="uk">також, дім</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="sdiv"></div>
+    <div class="st" style="color:var(--red);">🔴 Особливі приголосні</div>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Буква/Комбо</th><th>Вимова</th><th>Правило</th><th>Приклад</th></tr></thead>
+        <tbody>
+          <tr><td class="de">W w</td><td class="ph">[в]</td><td class="uk">завжди [в], НЕ [w]!</td><td class="de">Wie, wohnen</td></tr>
+          <tr><td class="de">V v</td><td class="ph">[ф]</td><td class="uk">нім. слова = [ф]</td><td class="de">Vater, von</td></tr>
+          <tr><td class="de">Z z</td><td class="ph">[ц]</td><td class="uk">завжди [ц]</td><td class="de">zu, zehn, Zeit</td></tr>
+          <tr><td class="de">J j</td><td class="ph">[й]</td><td class="uk">завжди [й], НЕ [дж]!</td><td class="de">ja, Jahr</td></tr>
+          <tr><td class="de">sch</td><td class="ph">[ш]</td><td class="uk">3 букви = 1 звук</td><td class="de">schön, Schule</td></tr>
+          <tr><td class="de">ch</td><td class="ph">[х/хь]</td><td class="uk">після a/o/u=[х]; після e/i=[хь]</td><td class="de">noch / ich</td></tr>
+          <tr><td class="de">sp / st</td><td class="ph">[шп/шт]</td><td class="uk">тільки на початку слова!</td><td class="de">Sport, Student</td></tr>
+          <tr><td class="de">tsch</td><td class="ph">[ч]</td><td class="uk">4 букви = 1 звук [ч]</td><td class="de">Tschüss</td></tr>
+          <tr><td class="de">ß</td><td class="ph">[сс]</td><td class="uk">після довгого голосного</td><td class="de">heiße, Straße</td></tr>
+          <tr><td class="de">-ig (кінець)</td><td class="ph">[іх]</td><td class="uk">НЕ [іг]!</td><td class="de">richtig, fertig</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="sdiv"></div>
+    <div class="st" style="color:var(--red);">🎯 Наголос — Betonung</div>
+    <div class="rule">
+      <h4>📌 3 головні правила</h4>
+      <div style="display:flex;flex-direction:column;gap:7px;font-size:12.5px;line-height:1.65;">
+        <div><span style="color:var(--gold);font-weight:800;">①</span> Прості нім. слова → наголос на <b>першому складі</b>: <span style="font-family:'Unbounded',sans-serif;font-size:11px;">HA-llo, GU-ten</span></div>
+        <div><span style="color:var(--gold);font-weight:800;">②</span> Префікси (be-, ge-, er-) → наголос на <b>корені</b>: <span style="font-family:'Unbounded',sans-serif;font-size:11px;">ge-HEN</span></div>
+        <div><span style="color:var(--gold);font-weight:800;">③</span> Запозичені слова → наголос на <b>останньому складі</b>: <span style="font-family:'Unbounded',sans-serif;font-size:11px;">Stu-DENT, Res-tau-RANT</span></div>
+      </div>
+    </div>
+
+    <div class="sdiv"></div>
+    <div class="st" style="color:var(--red);">🗣️ Читай вголос — практика</div>
+    <div class="note n-blue"><div class="note-ico">📢</div><div><b>Завдання</b>Прочитай кожне слово вголос. Виправляй вимову разом з викладачем.</div></div>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Слово</th><th>Тренуємо</th><th>Вимова</th></tr></thead>
+        <tbody>
+          <tr><td class="de">schön</td><td class="uk">sch=[ш], ö=[öö]</td><td class="ph">[шен]</td></tr>
+          <tr><td class="de">sprechen</td><td class="uk">sp=[шп] на початку</td><td class="ph">[шпрехен]</td></tr>
+          <tr><td class="de">Tschüss</td><td class="uk">tsch=[ч]</td><td class="ph">[чюс]</td></tr>
+          <tr><td class="de">heiße</td><td class="uk">ei=[ай], ß=[сс]</td><td class="ph">[хайсе]</td></tr>
+          <tr><td class="de">Student</td><td class="uk">st=[шт], наголос останній</td><td class="ph">[штудЕнт]</td></tr>
+          <tr><td class="de">Wie geht es Ihnen?</td><td class="uk">W=[в], ie=[ії]</td><td class="ph">[ві гет ес інен]</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 5 GREETINGS ══ -->
+<div class="block t-green" id="b5">
+  <div class="block-head">
+    <div class="bh-icon">👋</div>
+    <div class="bh-text"><h2>Привітання · Прощання · Знайомство</h2><p>Лексика для першого діалогу</p></div>
+    <div class="bh-time">⏱ 7 хв</div>
+  </div>
+  <div class="block-body">
+    <div class="st" style="color:var(--green);">☀️ Привітання та прощання</div>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Ситуація</th><th>Фраза</th><th>Вимова</th><th>Переклад</th></tr></thead>
+        <tbody>
+          <tr><td class="uk">🌅 Вранці</td><td class="de">Guten Morgen!</td><td class="ph">[гутен морген]</td><td class="uk">Добрий ранок!</td></tr>
+          <tr><td class="uk">☀️ Вдень</td><td class="de">Guten Tag!</td><td class="ph">[гутен так]</td><td class="uk">Добрий день!</td></tr>
+          <tr><td class="uk">🌆 Ввечері</td><td class="de">Guten Abend!</td><td class="ph">[гутен абенд]</td><td class="uk">Добрий вечір!</td></tr>
+          <tr><td class="uk">💬 Неформально</td><td class="de">Hallo! / Hi!</td><td class="ph">[хало] / [хі]</td><td class="uk">Привіт!</td></tr>
+          <tr><td class="uk">🤝 Офіційно</td><td class="de">Auf Wiedersehen!</td><td class="ph">[ауф відерзеен]</td><td class="uk">До побачення!</td></tr>
+          <tr><td class="uk">💬 Неформально</td><td class="de">Tschüss!</td><td class="ph">[чюс]</td><td class="uk">Поки! Бувай!</td></tr>
+          <tr><td class="uk">🌙 На ніч</td><td class="de">Gute Nacht!</td><td class="ph">[гуте нахт]</td><td class="uk">На добраніч!</td></tr>
+          <tr><td class="uk">📅 До скорого</td><td class="de">Bis bald!</td><td class="ph">[біс балд]</td><td class="uk">До скорого!</td></tr>
+          <tr><td class="uk">❓ Як справи? (офіц.)</td><td class="de">Wie geht es Ihnen?</td><td class="ph">[ві гет ес інен]</td><td class="uk">Як у вас справи?</td></tr>
+          <tr><td class="uk">❓ Як справи? (неф.)</td><td class="de">Wie geht's?</td><td class="ph">[ві гетс]</td><td class="uk">Як справи?</td></tr>
+          <tr><td class="uk">✅ Відповідь</td><td class="de">Danke, gut!</td><td class="ph">[данке, гут]</td><td class="uk">Дякую, добре!</td></tr>
+          <tr><td class="uk">↩️ А у вас?</td><td class="de">Und Ihnen? / Und dir?</td><td class="ph">[унд інен / унд дір]</td><td class="uk">А у вас? / А у тебе?</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="rule"><h4>📌 Sie (Ви) vs du (ти)</h4><p style="font-size:12.5px;line-height:1.7;"><b>Sie</b> (велика літера!) — офіційно: з незнайомими, начальством.<br><b>du</b> — неформально: з друзями, сім'єю, однолітками.</p></div>
+
+    <div class="sdiv"></div>
+    <div class="st" style="color:var(--green);">🙋 Знайомство — Sich vorstellen</div>
+    <div class="vc-grid">
+      <div class="vc"><div class="vc-de">Ich heiße …</div><div class="vc-ph">[іх хайсе]</div><div class="vc-uk">Мене звати …</div><div class="vc-use">Ich heiße Anna.</div></div>
+      <div class="vc"><div class="vc-de">Ich bin …</div><div class="vc-ph">[іх бін]</div><div class="vc-uk">Я є … / Я —</div><div class="vc-use">Ich bin Lehrerin.</div></div>
+      <div class="vc"><div class="vc-de">Wie heißen Sie?</div><div class="vc-ph">[ві хайсен зі]</div><div class="vc-uk">Як вас звати?</div><div class="vc-use">формально</div></div>
+      <div class="vc"><div class="vc-de">Ich komme aus …</div><div class="vc-ph">[іх коме аус]</div><div class="vc-uk">Я з …</div><div class="vc-use">… der Ukraine</div></div>
+      <div class="vc"><div class="vc-de">Ich wohne in …</div><div class="vc-ph">[іх воне ін]</div><div class="vc-uk">Я живу в …</div><div class="vc-use">… in Kyiv</div></div>
+      <div class="vc"><div class="vc-de">Ich lerne Deutsch.</div><div class="vc-ph">[іх лерне дойч]</div><div class="vc-uk">Я вчу німецьку.</div><div class="vc-use">🎯 ключова!</div></div>
+      <div class="vc"><div class="vc-de">Freut mich!</div><div class="vc-ph">[фройт міх]</div><div class="vc-uk">Приємно!</div><div class="vc-use">після знайомства</div></div>
+      <div class="vc"><div class="vc-de">Freut mich auch!</div><div class="vc-ph">[фройт міх аух]</div><div class="vc-uk">Мені теж!</div><div class="vc-use">у відповідь</div></div>
+    </div>
+
+    <div class="note n-green"><div class="note-ico">🌍</div><div><b>Країни</b>die Ukraine 🇺🇦 · Deutschland 🇩🇪 · Österreich 🇦🇹 · Polen 🇵🇱 · Frankreich 🇫🇷 · die USA 🇺🇸 · Italien 🇮🇹</div></div>
+
+    <div class="sdiv"></div>
+    <div class="st" style="color:var(--green);">💬 Зразковий діалог</div>
+    <div class="dlg">
+      <div class="dl"><span class="sp sp-a">А</span><div class="dl-t">Guten Tag! Ich heiße Thomas. Wie heißen Sie?<small>Добрий день! Мене звати Томас. Як вас звати?</small></div></div>
+      <div class="dl"><span class="sp sp-b">Б</span><div class="dl-t">Guten Tag! Ich heiße Anna. Freut mich!<small>Добрий день! Мене звати Анна. Приємно!</small></div></div>
+      <div class="dl"><span class="sp sp-a">А</span><div class="dl-t">Freut mich auch! Woher kommen Sie?<small>Мені теж! Звідки ви?</small></div></div>
+      <div class="dl"><span class="sp sp-b">Б</span><div class="dl-t">Ich komme aus der Ukraine. Ich wohne in Kyiv.<small>Я з України. Живу в Києві.</small></div></div>
+      <div class="dl"><span class="sp sp-a">А</span><div class="dl-t">Wie geht es Ihnen?<small>Як у вас справи?</small></div></div>
+      <div class="dl"><span class="sp sp-b">Б</span><div class="dl-t">Danke, gut! Und Ihnen?<small>Дякую, добре! А у вас?</small></div></div>
+      <div class="dl"><span class="sp sp-a">А</span><div class="dl-t">Auch gut! Auf Wiedersehen!<small>Теж добре! До побачення!</small></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 6 EXERCISES ══ -->
+<div class="block t-teal" id="b6">
+  <div class="block-head">
+    <div class="bh-icon">✏️</div>
+    <div class="bh-text"><h2>Контрольовані вправи</h2><p>Закріплення матеріалу</p></div>
+    <div class="bh-time">⏱ 8 хв</div>
+  </div>
+  <div class="block-body">
+    <div class="ex-block">
+      <div class="ex-label"><span class="ex-n">1</span> Multiple Choice — Вибери правильний варіант</div>
+      <p class="mc-q">1. Як читається буква W по-німецьки?</p>
+      <div class="mc-opts">
+        <div class="mc-o" onclick="mc(this,false)"><div class="mc-dot"></div>[w] як в англійській</div>
+        <div class="mc-o" onclick="mc(this,true)"><div class="mc-dot"></div>[в] як в українській</div>
+        <div class="mc-o" onclick="mc(this,false)"><div class="mc-dot"></div>[у]</div>
+      </div>
+      <p class="mc-q">2. Як читається «sp» на початку слова «Sport»?</p>
+      <div class="mc-opts">
+        <div class="mc-o" onclick="mc(this,false)"><div class="mc-dot"></div>[сп]</div>
+        <div class="mc-o" onclick="mc(this,true)"><div class="mc-dot"></div>[шп]</div>
+        <div class="mc-o" onclick="mc(this,false)"><div class="mc-dot"></div>[зп]</div>
+      </div>
+      <p class="mc-q">3. Яку фразу вживають ТІЛЬКИ офіційно?</p>
+      <div class="mc-opts">
+        <div class="mc-o" onclick="mc(this,false)"><div class="mc-dot"></div>Tschüss!</div>
+        <div class="mc-o" onclick="mc(this,true)"><div class="mc-dot"></div>Auf Wiedersehen!</div>
+        <div class="mc-o" onclick="mc(this,false)"><div class="mc-dot"></div>Hi!</div>
+      </div>
+      <p class="mc-q">4. Що означає «Freut mich!»?</p>
+      <div class="mc-opts">
+        <div class="mc-o" onclick="mc(this,false)"><div class="mc-dot"></div>Дякую!</div>
+        <div class="mc-o" onclick="mc(this,true)"><div class="mc-dot"></div>Приємно познайомитись!</div>
+        <div class="mc-o" onclick="mc(this,false)"><div class="mc-dot"></div>До побачення!</div>
+      </div>
+    </div>
+
+    <div class="ex-block">
+      <div class="ex-label"><span class="ex-n">2</span> Заповни пропуски</div>
+      <p style="font-size:12px;color:var(--ink2);margin-bottom:10px;">Слова: <b style="color:var(--gold);">heiße · komme · wohne · lerne · Freut</b></p>
+      <p class="gap-s">1. Ich <input class="gap-i" data-ans="heiße" placeholder="___"> Anna.</p>
+      <p class="gap-s">2. Ich <input class="gap-i" data-ans="komme" placeholder="___"> aus der Ukraine.</p>
+      <p class="gap-s">3. Ich <input class="gap-i" data-ans="wohne" placeholder="___"> in Kyiv.</p>
+      <p class="gap-s">4. Ich <input class="gap-i" data-ans="lerne" placeholder="___"> Deutsch.</p>
+      <p class="gap-s">5. <input class="gap-i" data-ans="Freut" placeholder="___"> mich!</p>
+      <button class="btn btn-ok" onclick="checkGaps()">✅ Перевірити</button>
+      <button class="btn btn-show" onclick="show('a1')">👁 Відповіді</button>
+      <div class="ans-box" id="a1">heiße · komme · wohne · lerne · Freut</div>
+    </div>
+
+    <div class="ex-block">
+      <div class="ex-label"><span class="ex-n">3</span> З'єднай пари</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+        <div>
+          <div style="font-size:12.5px;padding:6px 0;border-bottom:1px solid var(--border);">1. Guten Morgen!</div>
+          <div style="font-size:12.5px;padding:6px 0;border-bottom:1px solid var(--border);">2. Auf Wiedersehen!</div>
+          <div style="font-size:12.5px;padding:6px 0;border-bottom:1px solid var(--border);">3. Wie heißen Sie?</div>
+          <div style="font-size:12.5px;padding:6px 0;border-bottom:1px solid var(--border);">4. Danke, gut!</div>
+          <div style="font-size:12.5px;padding:6px 0;">5. Woher kommen Sie?</div>
+        </div>
+        <div style="color:var(--ink2);">
+          <div style="font-size:12.5px;padding:6px 0;border-bottom:1px solid var(--border);">А. Дякую, добре!</div>
+          <div style="font-size:12.5px;padding:6px 0;border-bottom:1px solid var(--border);">Б. До побачення!</div>
+          <div style="font-size:12.5px;padding:6px 0;border-bottom:1px solid var(--border);">В. Добрий ранок!</div>
+          <div style="font-size:12.5px;padding:6px 0;border-bottom:1px solid var(--border);">Г. Звідки ви?</div>
+          <div style="font-size:12.5px;padding:6px 0;">Д. Як вас звати?</div>
+        </div>
+      </div>
+      <button class="btn btn-show" style="margin-top:10px;" onclick="show('a2')">👁 Відповіді</button>
+      <div class="ans-box" id="a2" style="display:block;margin-top:8px;">1–В · 2–Б · 3–Д · 4–А · 5–Г</div>
+    </div>
+
+    <div class="ex-block">
+      <div class="ex-label"><span class="ex-n">4</span> Переклад на німецьку</div>
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <span style="font-size:12.5px;min-width:200px;color:var(--ink2);">Привіт! Мене звати [ім'я].</span>
+          <input style="flex:1;min-width:150px;background:var(--bg);border:1.5px solid var(--border);border-radius:7px;padding:7px 10px;color:var(--ink);font-size:12px;outline:none;" placeholder="Твій переклад...">
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <span style="font-size:12.5px;min-width:200px;color:var(--ink2);">Я з України. Живу в Одесі.</span>
+          <input style="flex:1;min-width:150px;background:var(--bg);border:1.5px solid var(--border);border-radius:7px;padding:7px 10px;color:var(--ink);font-size:12px;outline:none;" placeholder="Твій переклад...">
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <span style="font-size:12.5px;min-width:200px;color:var(--ink2);">Як справи? — Дякую, добре!</span>
+          <input style="flex:1;min-width:150px;background:var(--bg);border:1.5px solid var(--border);border-radius:7px;padding:7px 10px;color:var(--ink);font-size:12px;outline:none;" placeholder="Твій переклад...">
+        </div>
+      </div>
+      <button class="btn btn-show" style="margin-top:10px;" onclick="show('a3')">👁 Відповіді</button>
+      <div class="ans-box" id="a3">1. Hallo! Ich heiße [ім'я].<br>2. Ich komme aus der Ukraine. Ich wohne in Odessa.<br>3. Wie geht's? — Danke, gut!</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 7 GAME ══ -->
+<div class="block t-purple" id="b7">
+  <div class="block-head">
+    <div class="bh-icon">🎮</div>
+    <div class="bh-text"><h2>Ігрова активність</h2><p>Картки + Ситуаційна гра</p></div>
+    <div class="bh-time">⏱ 8 хв</div>
+  </div>
+  <div class="block-body">
+    <div class="st" style="color:var(--purple);">🃏 Перекладай картку — клікни і перевір!</div>
+    <p style="font-size:12px;color:var(--ink2);margin-bottom:8px;">Спочатку переклади ВГОЛОС, потім клікни — порівняй з відповіддю.</p>
+    <div class="flip-wrap">
+      <div class="flip-c" onclick="this.classList.toggle('flipped')"><div class="flip-i"><div class="card-f cf">GUTEN TAG</div><div class="card-f cb">Добрий день!<small>☀️ вдень</small></div></div></div>
+      <div class="flip-c" onclick="this.classList.toggle('flipped')"><div class="flip-i"><div class="card-f cf">TSCHÜSS</div><div class="card-f cb">Поки!<small>💬 неформально</small></div></div></div>
+      <div class="flip-c" onclick="this.classList.toggle('flipped')"><div class="flip-i"><div class="card-f cf">ICH HEIßE</div><div class="card-f cb">Мене звати…<small>🙋 знайомство</small></div></div></div>
+      <div class="flip-c" onclick="this.classList.toggle('flipped')"><div class="flip-i"><div class="card-f cf">FREUT MICH</div><div class="card-f cb">Приємно!<small>🤝 після знайомства</small></div></div></div>
+      <div class="flip-c" onclick="this.classList.toggle('flipped')"><div class="flip-i"><div class="card-f cf">WIE GEHT'S?</div><div class="card-f cb">Як справи?<small>💬 неформально</small></div></div></div>
+      <div class="flip-c" onclick="this.classList.toggle('flipped')"><div class="flip-i"><div class="card-f cf">ICH KOMME AUS</div><div class="card-f cb">Я з…<small>🌍 країна</small></div></div></div>
+      <div class="flip-c" onclick="this.classList.toggle('flipped')"><div class="flip-i"><div class="card-f cf">AUF WIEDERSEHEN</div><div class="card-f cb">До побачення!<small>🤝 офіційно</small></div></div></div>
+      <div class="flip-c" onclick="this.classList.toggle('flipped')"><div class="flip-i"><div class="card-f cf">BIS BALD!</div><div class="card-f cb">До скорого!<small>📅</small></div></div></div>
+      <div class="flip-c" onclick="this.classList.toggle('flipped')"><div class="flip-i"><div class="card-f cf">ICH LERNE DEUTSCH</div><div class="card-f cb">Я вчу нім.!<small>🎯 важлива!</small></div></div></div>
+    </div>
+
+    <div class="sdiv"></div>
+    <div class="game-card">
+      <div class="game-title">🎭 Гра «Швидка відповідь»</div>
+      <p style="font-size:12.5px;color:var(--ink2);margin-bottom:12px;">Викладач читає ситуацію — учень відповідає по-німецьки якнайшвидше. Ціль: 6/6!</p>
+      <ul class="grl">
+        <li>Викладач описує ситуацію українською</li>
+        <li>Учень відповідає по-німецьки ОДРАЗУ</li>
+        <li>Правильно = ✅ +1 бал. Ціль: 6 балів</li>
+        <li>Бонус за правильну вимову — подвійний бал!</li>
+      </ul>
+      <div style="margin-top:12px;display:flex;flex-direction:column;gap:5px;">
+        <div class="sit"><span class="sit-n">С1</span><span>Ти вперше зустрів людину вдень в офісі. Що скажеш?</span></div>
+        <div class="sit"><span class="sit-n">С2</span><span>Друг питає «Wie geht's?» — що відповідаєш?</span></div>
+        <div class="sit"><span class="sit-n">С3</span><span>Незнайома людина питає «Wie heißen Sie?»</span></div>
+        <div class="sit"><span class="sit-n">С4</span><span>Тебе питають «Woher kommen Sie?»</span></div>
+        <div class="sit"><span class="sit-n">С5</span><span>Ти прощаєшся з начальником офіційно</span></div>
+        <div class="sit"><span class="sit-n">С6</span><span>Ти щойно познайомився — що кажеш після?</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 8 SPEAKING ══ -->
+<div class="block t-red" id="b8">
+  <div class="block-head">
+    <div class="bh-icon">🗣️</div>
+    <div class="bh-text"><h2>Speaking Practice</h2><p>Говоримо вголос</p></div>
+    <div class="bh-time">⏱ 5–7 хв</div>
+  </div>
+  <div class="block-body">
+    <div class="note n-gold"><div class="note-ico">🎙️</div><div><b>Для викладача</b>Задавайте запитання природно. Виправляйте м'яко — повторіть правильно і попросіть повторити. Хваліть за кожну спробу!</div></div>
+    <div class="st" style="color:var(--red);">❓ Питання для розмови</div>
+    <div class="spq"><div class="qn">1</div><div class="qb"><b>Wie heißen Sie?</b><div class="qh">→ Ich heiße [ім'я].</div></div></div>
+    <div class="spq"><div class="qn">2</div><div class="qb"><b>Woher kommen Sie?</b><div class="qh">→ Ich komme aus der Ukraine.</div></div></div>
+    <div class="spq"><div class="qn">3</div><div class="qb"><b>Wo wohnen Sie?</b><div class="qh">→ Ich wohne in [місто].</div></div></div>
+    <div class="spq"><div class="qn">4</div><div class="qb"><b>Wie geht es Ihnen?</b><div class="qh">→ Danke, gut! Und Ihnen?</div></div></div>
+    <div class="spq"><div class="qn">5</div><div class="qb"><b>Sprechen Sie Deutsch?</b><div class="qh">→ Ein bisschen. Ich lerne Deutsch.</div></div></div>
+
+    <div class="rp">
+      <div class="rp-title">🎭 Рольова ситуація</div>
+      <p style="font-size:12.5px;line-height:1.7;margin-bottom:10px;"><b>Ситуація:</b> Перший день у мовній школі в Берліні. Розіграйте повний діалог від привітання до прощання — без підказок!</p>
+      <div class="dlg">
+        <div class="dl"><span class="sp sp-b">Викл.</span><div class="dl-t">Guten Tag! Ich bin [ім'я]. Wie heißen Sie?</div></div>
+        <div class="dl"><span class="sp sp-a">Учень</span><div class="dl-t">Guten Tag! Ich heiße ___. Freut mich!</div></div>
+        <div class="dl"><span class="sp sp-b">Викл.</span><div class="dl-t">Freut mich auch! Woher kommen Sie?</div></div>
+        <div class="dl"><span class="sp sp-a">Учень</span><div class="dl-t">Ich komme aus der Ukraine. Ich wohne in ___.</div></div>
+        <div class="dl"><span class="sp sp-b">Викл.</span><div class="dl-t">Wie geht es Ihnen?</div></div>
+        <div class="dl"><span class="sp sp-a">Учень</span><div class="dl-t">Danke, gut! Und Ihnen?</div></div>
+        <div class="dl"><span class="sp sp-b">Викл.</span><div class="dl-t">Auch gut! Auf Wiedersehen!</div></div>
+        <div class="dl"><span class="sp sp-a">Учень</span><div class="dl-t">Auf Wiedersehen! Bis bald!</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 9 TEST ══ -->
+<div class="block t-gold" id="b9">
+  <div class="block-head">
+    <div class="bh-icon">🧪</div>
+    <div class="bh-text"><h2>Міні-тест</h2><p>5 запитань · Перевір себе!</p></div>
+    <div class="bh-time">⏱ 5 хв</div>
+  </div>
+  <div class="block-body">
+    <div class="note n-blue"><div class="note-ico">📊</div><div><b>Умова</b>Клікай на відповідь. Зелений = правильно, Червоний = ні. Ціль: 4–5 з 5!</div></div>
+    <div class="tq">
+      <div class="tq-l">Питання 1 · Алфавіт</div>
+      <div class="tq-t">Яка з цих букв є ВИКЛЮЧНО німецькою?</div>
+      <div class="tq-opts">
+        <div class="tq-o" onclick="tq(this,false)">A</div>
+        <div class="tq-o" onclick="tq(this,false)">S</div>
+        <div class="tq-o" onclick="tq(this,true)">Ö</div>
+        <div class="tq-o" onclick="tq(this,false)">M</div>
+      </div>
+    </div>
+    <div class="tq">
+      <div class="tq-l">Питання 2 · Читання</div>
+      <div class="tq-t">Як читається дифтонг «eu»?</div>
+      <div class="tq-opts">
+        <div class="tq-o" onclick="tq(this,false)">[еу]</div>
+        <div class="tq-o" onclick="tq(this,true)">[ой]</div>
+        <div class="tq-o" onclick="tq(this,false)">[ій]</div>
+        <div class="tq-o" onclick="tq(this,false)">[ай]</div>
+      </div>
+    </div>
+    <div class="tq">
+      <div class="tq-l">Питання 3 · Переклад</div>
+      <div class="tq-t">Як сказати «Я з України. Живу в Одесі.»</div>
+      <div class="tq-opts">
+        <div class="tq-o" onclick="tq(this,false)">Ich heiße Ukraine. Ich bin Odessa.</div>
+        <div class="tq-o" onclick="tq(this,true)">Ich komme aus der Ukraine. Ich wohne in Odessa.</div>
+        <div class="tq-o" onclick="tq(this,false)">Ich wohne Ukraine. Ich komme Odessa.</div>
+      </div>
+    </div>
+    <div class="tq">
+      <div class="tq-l">Питання 4 · Ситуація</div>
+      <div class="tq-t">Вечір, ти зустрів знайомого. Правильне привітання?</div>
+      <div class="tq-opts">
+        <div class="tq-o" onclick="tq(this,false)">Guten Morgen!</div>
+        <div class="tq-o" onclick="tq(this,false)">Guten Tag!</div>
+        <div class="tq-o" onclick="tq(this,true)">Guten Abend!</div>
+      </div>
+    </div>
+    <div class="tq">
+      <div class="tq-l">Питання 5 · Вимова</div>
+      <div class="tq-t">Як правильно читається «Student»?</div>
+      <div class="tq-opts">
+        <div class="tq-o" onclick="tq(this,false)">[студент] — наголос на першому</div>
+        <div class="tq-o" onclick="tq(this,true)">[штудЕнт] — наголос на останньому</div>
+        <div class="tq-o" onclick="tq(this,false)">[стyдент] — без «ш»</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 10 SUMMARY ══ -->
+<div class="block t-green" id="b10">
+  <div class="block-head">
+    <div class="bh-icon">✅</div>
+    <div class="bh-text"><h2>Підсумок уроку</h2><p>Що ми сьогодні опанували</p></div>
+    <div class="bh-time">⏱ 2 хв</div>
+  </div>
+  <div class="block-body">
+    <div class="note n-green"><div class="note-ico">🌟</div><div><b>Відмінна робота!</b>За цей урок ти пройшов шлях від нуля до першого повноцінного діалогу. Це серйозний крок!</div></div>
+    <div class="sum-grid">
+      <div class="sum-c"><div class="sc-em">🔤</div><div class="sc-t">Алфавіт</div><div class="sc-b">26 + Ä Ö Ü ß. Кожна буква читається!</div></div>
+      <div class="sum-c"><div class="sc-em">📖</div><div class="sc-t">Читання</div><div class="sc-b">W=[в] · V=[ф] · Z=[ц] · J=[й] · sch=[ш] · sp/st=[шп/шт] · ei=[ай] · eu=[ой]</div></div>
+      <div class="sum-c"><div class="sc-em">☀️</div><div class="sc-t">Привітання</div><div class="sc-b">Guten Morgen/Tag/Abend · Hallo · Hi</div></div>
+      <div class="sum-c"><div class="sc-em">👋</div><div class="sc-t">Прощання</div><div class="sc-b">Auf Wiedersehen · Tschüss · Bis bald</div></div>
+      <div class="sum-c"><div class="sc-em">🙋</div><div class="sc-t">Знайомство</div><div class="sc-b">Ich heiße… · komme aus… · wohne in… · Freut mich!</div></div>
+      <div class="sum-c"><div class="sc-em">🤝</div><div class="sc-t">Sie / du</div><div class="sc-b">Sie = офіційне Ви · du = неформальне ти</div></div>
+    </div>
+    <div class="quote">
+      <p>„Jede Reise beginnt mit dem ersten Schritt."</p>
+      <p>«Кожна подорож починається з першого кроку.»</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 11 HOMEWORK ══ -->
+<div class="block t-gold" id="b11">
+  <div class="block-head">
+    <div class="bh-icon">📝</div>
+    <div class="bh-text"><h2>Домашнє завдання</h2><p>3 вправи до наступного уроку</p></div>
+    <div class="bh-time">📅 До наступного уроку</div>
+  </div>
+  <div class="block-body">
+    <div class="hw-item">
+      <div class="hw-ico hw-i-w">✍️</div>
+      <div class="hw-body">
+        <h4>📄 Письмова вправа</h4>
+        <p>Напиши знайомство про себе по-німецьки (6–8 речень): ім'я, звідки, де живеш, що вивчаєш. Додай привітання і прощання.</p>
+        <div class="hw-eg">Hallo! Ich heiße Maria. Ich komme aus der Ukraine. Ich wohne in Lwiw. Ich lerne Deutsch. Freut mich! Bis bald!</div>
+      </div>
+    </div>
+    <div class="hw-item">
+      <div class="hw-ico hw-i-s">🎙️</div>
+      <div class="hw-body">
+        <h4>🗣️ Розмовна вправа</h4>
+        <p>Запиши голосове або відео (30–60 сек): прочитай своє знайомство вголос. Увага на вимову: heiße, Tschüss, sprechen, schön.</p>
+        <div class="hw-eg">Мета: говорити без пауз. Надішли запис викладачу!</div>
+      </div>
+    </div>
+    <div class="hw-item">
+      <div class="hw-ico hw-i-c">🎨</div>
+      <div class="hw-body">
+        <h4>✨ Творча вправа — «Мовна картка»</h4>
+        <p>Намалюй картку з 6 улюбленими фразами. Прикріпи на холодильник і читай вголос щоранку!</p>
+        <div class="hw-eg">Hallo · Guten Morgen · Wie geht's? · Danke, gut! · Freut mich! · Auf Wiedersehen!</div>
+      </div>
+    </div>
+    <div class="note n-gold" style="margin-top:14px;"><div class="note-ico">💫</div><div><b>Порада на тиждень</b>Щоразу вітаючись — думай по-німецьки! «Добрий ранок» → Guten Morgen! «Поки» → Tschüss! Безкоштовна практика кожного дня.</div></div>
+  </div>
+</div>
+
+</div><!-- /content -->
+
+<script>
+function go(id){const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});}
+
+// nav highlight
+const tabs=document.querySelectorAll('.nav-tab');
+const ids=['b1','b2','b3','b4','b5','b6','b7','b8','b9','b10','b11'];
+const secs=ids.map(i=>document.getElementById(i));
+window.addEventListener('scroll',()=>{
+  let c=0;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<120)c=i;});
+  tabs.forEach((t,i)=>t.classList.toggle('on',i===c));
+},{passive:true});
+
+// scroll reveal
+const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('vis');});},{threshold:.06});
+document.querySelectorAll('.block').forEach(b=>obs.observe(b));
+
+// MC
+function mc(el,ok){
+  el.parentElement.querySelectorAll('.mc-o').forEach(o=>o.style.pointerEvents='none');
+  el.classList.add(ok?'ok':'bad');
+}
+
+// GAPS
+function checkGaps(){
+  document.querySelectorAll('.gap-i').forEach(i=>{
+    const a=(i.dataset.ans||'').toLowerCase().trim();
+    const v=i.value.toLowerCase().trim();
+    i.classList.remove('ok','bad');
+    if(!v)return;
+    i.classList.add(v===a?'ok':'bad');
+  });
+}
+
+// SHOW ANSWER
+function show(id){const el=document.getElementById(id);if(el)el.style.display='block';}
+
+// TEST
+function tq(el,ok){
+  el.parentElement.querySelectorAll('.tq-o').forEach(o=>o.style.pointerEvents='none');
+  el.classList.add(ok?'ok':'bad');
+}
+</script>
+</body>
+</html>
